@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04824d8554933d546944af33982bbcad, type: 3}
+  m_Name: garrafa_pet
+  m_EditorClassIdentifier: Assembly-CSharp::RioTubarao.ItemData
+  id: garrafa_pet
+  displayName: GARRAFA PET
+  bin: 0
+  phrase: "RECICLAR EVITA PL\xC1STICO NO RIO."
+  firstPhase: 1
+  icon: {fileID: 21300000, guid: 088e94ce8f68fbf4b82dcbebdd1e368d, type: 3}
+  floating:
+  - {fileID: -8084538845283624697, guid: 74602dc7e13f8814e8ad1c6477831c57, type: 3}
+  - {fileID: -4785619653157475615, guid: 74602dc7e13f8814e8ad1c6477831c57, type: 3}

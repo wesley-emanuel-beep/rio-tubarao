@@ -1,0 +1,615 @@
+{
+ "font": "big",
+ "image": "fonte_5x7.png",
+ "line_height": 12,
+ "baseline": 10,
+ "cap_height": 7,
+ "letter_spacing": 1,
+ "uppercase_only": true,
+ "note": "Texto em minusculas deve ser convertido para maiusculas antes de desenhar.",
+ "chars": [
+  {
+   "char": "A",
+   "id": 65,
+   "x": 0,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "B",
+   "id": 66,
+   "x": 6,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "C",
+   "id": 67,
+   "x": 12,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "D",
+   "id": 68,
+   "x": 18,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "E",
+   "id": 69,
+   "x": 24,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "F",
+   "id": 70,
+   "x": 30,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "G",
+   "id": 71,
+   "x": 36,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "H",
+   "id": 72,
+   "x": 42,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "I",
+   "id": 73,
+   "x": 48,
+   "y": 0,
+   "width": 3,
+   "height": 12,
+   "xadvance": 4
+  },
+  {
+   "char": "J",
+   "id": 74,
+   "x": 54,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "K",
+   "id": 75,
+   "x": 60,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "L",
+   "id": 76,
+   "x": 66,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "M",
+   "id": 77,
+   "x": 72,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "N",
+   "id": 78,
+   "x": 78,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "O",
+   "id": 79,
+   "x": 84,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "P",
+   "id": 80,
+   "x": 90,
+   "y": 0,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Q",
+   "id": 81,
+   "x": 0,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "R",
+   "id": 82,
+   "x": 6,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "S",
+   "id": 83,
+   "x": 12,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "T",
+   "id": 84,
+   "x": 18,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "U",
+   "id": 85,
+   "x": 24,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "V",
+   "id": 86,
+   "x": 30,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "W",
+   "id": 87,
+   "x": 36,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "X",
+   "id": 88,
+   "x": 42,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Y",
+   "id": 89,
+   "x": 48,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Z",
+   "id": 90,
+   "x": 54,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "0",
+   "id": 48,
+   "x": 60,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "1",
+   "id": 49,
+   "x": 66,
+   "y": 13,
+   "width": 3,
+   "height": 12,
+   "xadvance": 4
+  },
+  {
+   "char": "2",
+   "id": 50,
+   "x": 72,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "3",
+   "id": 51,
+   "x": 78,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "4",
+   "id": 52,
+   "x": 84,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "5",
+   "id": 53,
+   "x": 90,
+   "y": 13,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "6",
+   "id": 54,
+   "x": 0,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "7",
+   "id": 55,
+   "x": 6,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "8",
+   "id": 56,
+   "x": 12,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "9",
+   "id": 57,
+   "x": 18,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": ":",
+   "id": 58,
+   "x": 24,
+   "y": 26,
+   "width": 1,
+   "height": 12,
+   "xadvance": 2
+  },
+  {
+   "char": ".",
+   "id": 46,
+   "x": 30,
+   "y": 26,
+   "width": 1,
+   "height": 12,
+   "xadvance": 2
+  },
+  {
+   "char": "/",
+   "id": 47,
+   "x": 36,
+   "y": 26,
+   "width": 3,
+   "height": 12,
+   "xadvance": 4
+  },
+  {
+   "char": "+",
+   "id": 43,
+   "x": 42,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "-",
+   "id": 45,
+   "x": 48,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "→",
+   "id": 8594,
+   "x": 54,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "·",
+   "id": 183,
+   "x": 60,
+   "y": 26,
+   "width": 1,
+   "height": 12,
+   "xadvance": 2
+  },
+  {
+   "char": "!",
+   "id": 33,
+   "x": 66,
+   "y": 26,
+   "width": 1,
+   "height": 12,
+   "xadvance": 2
+  },
+  {
+   "char": "%",
+   "id": 37,
+   "x": 72,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "?",
+   "id": 63,
+   "x": 78,
+   "y": 26,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": ",",
+   "id": 44,
+   "x": 84,
+   "y": 26,
+   "width": 2,
+   "height": 12,
+   "xadvance": 3
+  },
+  {
+   "char": "(",
+   "id": 40,
+   "x": 90,
+   "y": 26,
+   "width": 2,
+   "height": 12,
+   "xadvance": 3
+  },
+  {
+   "char": ")",
+   "id": 41,
+   "x": 0,
+   "y": 39,
+   "width": 2,
+   "height": 12,
+   "xadvance": 3
+  },
+  {
+   "char": "'",
+   "id": 39,
+   "x": 6,
+   "y": 39,
+   "width": 1,
+   "height": 12,
+   "xadvance": 2
+  },
+  {
+   "char": "=",
+   "id": 61,
+   "x": 12,
+   "y": 39,
+   "width": 4,
+   "height": 12,
+   "xadvance": 5
+  },
+  {
+   "char": "*",
+   "id": 42,
+   "x": 18,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "<",
+   "id": 60,
+   "x": 24,
+   "y": 39,
+   "width": 4,
+   "height": 12,
+   "xadvance": 5
+  },
+  {
+   "char": ">",
+   "id": 62,
+   "x": 30,
+   "y": 39,
+   "width": 4,
+   "height": 12,
+   "xadvance": 5
+  },
+  {
+   "char": " ",
+   "id": 32,
+   "x": 36,
+   "y": 39,
+   "width": 0,
+   "height": 12,
+   "xadvance": 4
+  },
+  {
+   "char": "Á",
+   "id": 193,
+   "x": 42,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "À",
+   "id": 192,
+   "x": 48,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Â",
+   "id": 194,
+   "x": 54,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Ã",
+   "id": 195,
+   "x": 60,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "É",
+   "id": 201,
+   "x": 66,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Ê",
+   "id": 202,
+   "x": 72,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Í",
+   "id": 205,
+   "x": 78,
+   "y": 39,
+   "width": 3,
+   "height": 12,
+   "xadvance": 4
+  },
+  {
+   "char": "Ó",
+   "id": 211,
+   "x": 84,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Ô",
+   "id": 212,
+   "x": 90,
+   "y": 39,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Õ",
+   "id": 213,
+   "x": 0,
+   "y": 52,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Ú",
+   "id": 218,
+   "x": 6,
+   "y": 52,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  },
+  {
+   "char": "Ç",
+   "id": 199,
+   "x": 12,
+   "y": 52,
+   "width": 5,
+   "height": 12,
+   "xadvance": 6
+  }
+ ]
+}

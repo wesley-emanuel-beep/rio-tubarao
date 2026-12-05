@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9a7ef18e421211488611ba340205e29, type: 3}
+  m_Name: fase2
+  m_EditorClassIdentifier: Assembly-CSharp::RioTubarao.PhaseData
+  index: 2
+  title: CENTRO URBANO
+  banks: {fileID: 21300000, guid: fdfc59c7dafd4d04ba03128af0fc7310, type: 3}
+  urban: 1
+  rain: 0
+  duration: 540
+  sortGoal: 20
+  rescueGoal: 3
+  waveGoal: 0
+  minHealthAtEnd: 0
+  items:
+  - {fileID: 11400000, guid: bb3518dda90652e4e852b75315d69e7d, type: 2}
+  - {fileID: 11400000, guid: 4c88e4c431b878846b932121be768b0d, type: 2}
+  - {fileID: 11400000, guid: 3f67e5c2d33be844a866130276c883c8, type: 2}
+  - {fileID: 11400000, guid: 80f8b83c8f973564490dfcaed2ce42cc, type: 2}
+  - {fileID: 11400000, guid: 3670d2644a9d11f48817cd49f996a5dd, type: 2}
+  - {fileID: 11400000, guid: c50005ba7cc0ec44983ece8a41760e81, type: 2}
+  spawnInterval: 6.5
+  maxFloating: 8
+  current: 7
+  bueiros: 1
+  bueiroInterval: 30
+  waveTimes: []
+  waveSize: 7
+  tire: {fileID: 0}
+  firstRescueAt: 25
+  rescueInterval: 38
+  maxTrapped: 2
+  lesson: "O LIXO JOGADO NA RUA DESCE PELOS BUEIROS AT\xC9 O RIO."

@@ -1,0 +1,1112 @@
+{
+  "pixels_per_unit": 16,
+  "reference_resolution": [
+    320,
+    180
+  ],
+  "filter": "Point",
+  "compression": "None",
+  "assets": [
+    {
+      "file": "sprites/canoa_remada.png",
+      "kind": "animation",
+      "frame_width": 64,
+      "frame_height": 44,
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "pivot": [
+        0.4688,
+        0.4545
+      ],
+      "note": "pivot no centro do casco"
+    },
+    {
+      "file": "sprites/canoa_parada.png",
+      "kind": "animation",
+      "frame_width": 64,
+      "frame_height": 44,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.4688,
+        0.4545
+      ]
+    },
+    {
+      "file": "sprites/canoa_sombra.png",
+      "kind": "sprite",
+      "width": 52,
+      "height": 12,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "note": "desenhar atras da canoa, deslocada +2 px em y"
+    },
+    {
+      "file": "sprites/peixe_nadando.png",
+      "kind": "animation",
+      "frame_width": 16,
+      "frame_height": 10,
+      "frames": 3,
+      "fps": 6,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/peixe_sombra.png",
+      "kind": "animation",
+      "frame_width": 16,
+      "frame_height": 10,
+      "frames": 2,
+      "fps": 6,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "note": "peixe submerso"
+    },
+    {
+      "file": "sprites/peixe_salto.png",
+      "kind": "animation",
+      "frame_width": 32,
+      "frame_height": 30,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "note": "tocar quando o peixe e resgatado"
+    },
+    {
+      "file": "sprites/peixe_preso_rede.png",
+      "kind": "animation",
+      "frame_width": 30,
+      "frame_height": 20,
+      "frames": 3,
+      "fps": 4,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/alerta.png",
+      "kind": "animation",
+      "frame_width": 9,
+      "frame_height": 10,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "file": "sprites/lixo/garrafa_pet.png",
+      "kind": "item",
+      "width": 16,
+      "height": 6
+    },
+    {
+      "file": "sprites/lixo/garrafa_pet_boiando.png",
+      "kind": "animation",
+      "frame_width": 26,
+      "frame_height": 14,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/lixo/lata.png",
+      "kind": "item",
+      "width": 11,
+      "height": 6
+    },
+    {
+      "file": "sprites/lixo/lata_boiando.png",
+      "kind": "animation",
+      "frame_width": 21,
+      "frame_height": 14,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/lixo/casca_banana.png",
+      "kind": "item",
+      "width": 13,
+      "height": 7
+    },
+    {
+      "file": "sprites/lixo/casca_banana_boiando.png",
+      "kind": "animation",
+      "frame_width": 23,
+      "frame_height": 15,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/lixo/sacola.png",
+      "kind": "item",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "file": "sprites/lixo/sacola_boiando.png",
+      "kind": "animation",
+      "frame_width": 25,
+      "frame_height": 19,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/lixo/isopor.png",
+      "kind": "item",
+      "width": 14,
+      "height": 10
+    },
+    {
+      "file": "sprites/lixo/isopor_boiando.png",
+      "kind": "animation",
+      "frame_width": 24,
+      "frame_height": 18,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/lixo/fralda.png",
+      "kind": "item",
+      "width": 15,
+      "height": 10
+    },
+    {
+      "file": "sprites/lixo/fralda_boiando.png",
+      "kind": "animation",
+      "frame_width": 25,
+      "frame_height": 18,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "sprites/lixo/pneu.png",
+      "kind": "item",
+      "width": 19,
+      "height": 12
+    },
+    {
+      "file": "sprites/lixo/pneu_boiando.png",
+      "kind": "animation",
+      "frame_width": 29,
+      "frame_height": 20,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "fx/coleta_pop.png",
+      "kind": "animation",
+      "frame_width": 15,
+      "frame_height": 15,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "fx/respingo.png",
+      "kind": "animation",
+      "frame_width": 17,
+      "frame_height": 14,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.15
+      ]
+    },
+    {
+      "file": "fx/brilho.png",
+      "kind": "animation",
+      "frame_width": 7,
+      "frame_height": 7,
+      "frames": 3,
+      "fps": 8,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "fx/ondulacao.png",
+      "kind": "animation",
+      "frame_width": 25,
+      "frame_height": 12,
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "fx/esteira.png",
+      "kind": "animation",
+      "frame_width": 40,
+      "frame_height": 16,
+      "frames": 3,
+      "fps": 8,
+      "loop": true,
+      "pivot": [
+        1.0,
+        0.5
+      ],
+      "note": "ponta direita encosta na popa"
+    },
+    {
+      "file": "fx/chuva_tela.png",
+      "kind": "animation",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 4,
+      "fps": 12,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "note": "tela cheia 320x180, fase 3"
+    },
+    {
+      "file": "fx/chuva_impacto.png",
+      "kind": "animation",
+      "frame_width": 7,
+      "frame_height": 4,
+      "frames": 3,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "fx/jorro_bueiro.png",
+      "kind": "animation",
+      "frame_width": 12,
+      "frame_height": 20,
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "note": "topo na boca do bueiro (x=[72, 168, 252])"
+    },
+    {
+      "file": "fx/anel_resgate.png",
+      "kind": "animation",
+      "frame_width": 17,
+      "frame_height": 17,
+      "frames": 8,
+      "fps": 0,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "note": "quadro = progresso do segurar (0..7 em 1,5 s)"
+    },
+    {
+      "file": "fx/zona_entrega_pneu.png",
+      "kind": "animation",
+      "frame_width": 26,
+      "frame_height": 14,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "fx/correnteza.png",
+      "kind": "animation",
+      "frame_width": 14,
+      "frame_height": 1,
+      "frames": 5,
+      "fps": 6,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "note": "risco que desliza com a corrente"
+    },
+    {
+      "file": "fx/remada.png",
+      "kind": "animation",
+      "frame_width": 9,
+      "frame_height": 5,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "note": "respingo do remo"
+    },
+    {
+      "file": "ui/borda_alerta.png",
+      "kind": "ui",
+      "width": 12,
+      "height": 104,
+      "pivot": [
+        0.0,
+        0.5
+      ],
+      "note": "pisca quando o lixo escapa"
+    },
+    {
+      "file": "decor/pier.png",
+      "kind": "decor",
+      "width": 30,
+      "height": 52,
+      "note": "posicao no mockup: canto sup. esq. em (32,20)"
+    },
+    {
+      "file": "decor/vitoria_regia.png",
+      "kind": "decor",
+      "width": 14,
+      "height": 10
+    },
+    {
+      "file": "decor/vitoria_regia_flor.png",
+      "kind": "decor",
+      "width": 14,
+      "height": 10
+    },
+    {
+      "file": "decor/pedra_1.png",
+      "kind": "decor",
+      "width": 16,
+      "height": 12
+    },
+    {
+      "file": "decor/pedra_2.png",
+      "kind": "decor",
+      "width": 16,
+      "height": 12
+    },
+    {
+      "file": "decor/taboa_1.png",
+      "kind": "decor",
+      "width": 18,
+      "height": 18
+    },
+    {
+      "file": "decor/taboa_2.png",
+      "kind": "decor",
+      "width": 18,
+      "height": 18
+    },
+    {
+      "files": [
+        "backgrounds/agua_limpa_0.png",
+        "backgrounds/agua_limpa_1.png",
+        "backgrounds/agua_limpa_2.png",
+        "backgrounds/agua_limpa_3.png"
+      ],
+      "kind": "water",
+      "width": 320,
+      "height": 180,
+      "fps": 4,
+      "note": "saude do rio: turva 0-33, normal 34-66, limpa 67-100"
+    },
+    {
+      "files": [
+        "backgrounds/agua_normal_0.png",
+        "backgrounds/agua_normal_1.png",
+        "backgrounds/agua_normal_2.png",
+        "backgrounds/agua_normal_3.png"
+      ],
+      "kind": "water",
+      "width": 320,
+      "height": 180,
+      "fps": 4,
+      "note": "saude do rio: turva 0-33, normal 34-66, limpa 67-100"
+    },
+    {
+      "files": [
+        "backgrounds/agua_turva_0.png",
+        "backgrounds/agua_turva_1.png",
+        "backgrounds/agua_turva_2.png",
+        "backgrounds/agua_turva_3.png"
+      ],
+      "kind": "water",
+      "width": 320,
+      "height": 180,
+      "fps": 4,
+      "note": "saude do rio: turva 0-33, normal 34-66, limpa 67-100"
+    },
+    {
+      "file": "backgrounds/margem_fase1.png",
+      "kind": "background",
+      "width": 320,
+      "height": 180,
+      "note": "por cima da agua"
+    },
+    {
+      "file": "backgrounds/margem_fase2_urbano.png",
+      "kind": "background",
+      "width": 320,
+      "height": 180,
+      "note": "bueiros em x=[72, 168, 252]"
+    },
+    {
+      "file": "backgrounds/margem_fase3_chuva.png",
+      "kind": "background",
+      "width": 320,
+      "height": 180
+    },
+    {
+      "file": "backgrounds/chuva_escurecer.png",
+      "kind": "overlay",
+      "width": 320,
+      "height": 180
+    },
+    {
+      "file": "ui/painel.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "note": "translucido (HUD)"
+    },
+    {
+      "file": "ui/painel_solido.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "note": "menus e popups"
+    },
+    {
+      "file": "ui/botao_sec_normal.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_sec_hover.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_sec_pressed.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_pri_normal.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_pri_hover.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_pri_pressed.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_ok_normal.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_ok_hover.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/botao_ok_pressed.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 16,
+      "border": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "note": "pressed: deslocar o texto 2 px para baixo"
+    },
+    {
+      "file": "ui/slot22_normal.png",
+      "kind": "ui",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "file": "ui/slot22_sel.png",
+      "kind": "ui",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "file": "ui/slot22_ok.png",
+      "kind": "ui",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "file": "ui/slot22_erro.png",
+      "kind": "ui",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "file": "ui/slot28_normal.png",
+      "kind": "ui",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "file": "ui/slot28_sel.png",
+      "kind": "ui",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "file": "ui/slot28_ok.png",
+      "kind": "ui",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "file": "ui/slot28_erro.png",
+      "kind": "ui",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "file": "ui/lixeira_reciclavel.png",
+      "kind": "ui",
+      "width": 14,
+      "height": 16
+    },
+    {
+      "file": "ui/lixeira_reciclavel_recebe.png",
+      "kind": "animation",
+      "frame_width": 14,
+      "frame_height": 19,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "file": "ui/lixeira_organico.png",
+      "kind": "ui",
+      "width": 14,
+      "height": 16
+    },
+    {
+      "file": "ui/lixeira_organico_recebe.png",
+      "kind": "animation",
+      "frame_width": 14,
+      "frame_height": 19,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "file": "ui/lixeira_rejeito.png",
+      "kind": "ui",
+      "width": 14,
+      "height": 16
+    },
+    {
+      "file": "ui/lixeira_rejeito_recebe.png",
+      "kind": "animation",
+      "frame_width": 14,
+      "frame_height": 19,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "file": "ui/saude_segmento_limpa.png",
+      "kind": "ui",
+      "width": 5,
+      "height": 4
+    },
+    {
+      "file": "ui/saude_segmento_normal.png",
+      "kind": "ui",
+      "width": 5,
+      "height": 4
+    },
+    {
+      "file": "ui/saude_segmento_turva.png",
+      "kind": "ui",
+      "width": 5,
+      "height": 4
+    },
+    {
+      "file": "ui/saude_segmento_vazio.png",
+      "kind": "ui",
+      "width": 5,
+      "height": 4
+    },
+    {
+      "file": "ui/icones/gota.png",
+      "kind": "icon",
+      "width": 7,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/peixe.png",
+      "kind": "icon",
+      "width": 11,
+      "height": 6
+    },
+    {
+      "file": "ui/icones/moeda.png",
+      "kind": "icon",
+      "width": 7,
+      "height": 7
+    },
+    {
+      "file": "ui/icones/relogio.png",
+      "kind": "icon",
+      "width": 7,
+      "height": 7
+    },
+    {
+      "file": "ui/icones/alerta.png",
+      "kind": "icon",
+      "width": 7,
+      "height": 8
+    },
+    {
+      "file": "ui/icones/pausa.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/jogar.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/engrenagem.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/som.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/mudo.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/musica.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/casa.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/reiniciar.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/voltar.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/cadeado.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/ajuda.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/mao.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/rede.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/check.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/x.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/estrela.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/icones/estrela_vazia.png",
+      "kind": "icon",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/estrela_grande.png",
+      "kind": "icon",
+      "width": 15,
+      "height": 15
+    },
+    {
+      "file": "ui/estrela_grande_vazia.png",
+      "kind": "icon",
+      "width": 15,
+      "height": 15
+    },
+    {
+      "file": "ui/joystick_base.png",
+      "kind": "ui",
+      "width": 37,
+      "height": 37
+    },
+    {
+      "file": "ui/joystick_alavanca.png",
+      "kind": "ui",
+      "width": 15,
+      "height": 15
+    },
+    {
+      "file": "ui/joystick_alavanca_pressionada.png",
+      "kind": "ui",
+      "width": 15,
+      "height": 15
+    },
+    {
+      "file": "ui/botao_acao_mao.png",
+      "kind": "ui",
+      "width": 31,
+      "height": 31
+    },
+    {
+      "file": "ui/botao_acao_mao_pressionado.png",
+      "kind": "ui",
+      "width": 31,
+      "height": 31
+    },
+    {
+      "file": "ui/botao_acao_rede.png",
+      "kind": "ui",
+      "width": 31,
+      "height": 31
+    },
+    {
+      "file": "ui/botao_acao_rede_pressionado.png",
+      "kind": "ui",
+      "width": 31,
+      "height": 31
+    },
+    {
+      "file": "ui/botao_acao.png",
+      "kind": "ui",
+      "width": 31,
+      "height": 31
+    },
+    {
+      "file": "ui/botao_acao_pressionado.png",
+      "kind": "ui",
+      "width": 31,
+      "height": 31
+    },
+    {
+      "file": "ui/caixa_marcar_off.png",
+      "kind": "ui",
+      "width": 11,
+      "height": 11
+    },
+    {
+      "file": "ui/caixa_marcar_on.png",
+      "kind": "ui",
+      "width": 11,
+      "height": 11
+    },
+    {
+      "file": "ui/slider_trilho.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 6,
+      "border": [
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "file": "ui/slider_preenchimento.png",
+      "kind": "9slice",
+      "width": 16,
+      "height": 6,
+      "border": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "ui/slider_botao.png",
+      "kind": "ui",
+      "width": 7,
+      "height": 10
+    },
+    {
+      "file": "ui/pixel_branco.png",
+      "kind": "ui",
+      "width": 4,
+      "height": 4,
+      "note": "esticar e tingir: escurecer a tela"
+    },
+    {
+      "file": "fonts/fonte_5x7.png",
+      "kind": "font",
+      "width": 96,
+      "height": 65,
+      "note": "glifos brancos, tingir no Unity"
+    },
+    {
+      "file": "fonts/fonte_3x5.png",
+      "kind": "font",
+      "width": 96,
+      "height": 55,
+      "note": "glifos brancos, tingir no Unity"
+    },
+    {
+      "file": "menu/logo.png",
+      "kind": "menu",
+      "width": 195,
+      "height": 52
+    },
+    {
+      "file": "menu/logo_com_subtitulo.png",
+      "kind": "menu",
+      "width": 209,
+      "height": 72
+    },
+    {
+      "file": "menu/fundo_titulo.png",
+      "kind": "menu",
+      "width": 320,
+      "height": 180,
+      "note": "cena da fase 1 sem HUD"
+    },
+    {
+      "file": "menu/miniatura_fase1.png",
+      "kind": "menu",
+      "width": 98,
+      "height": 56
+    },
+    {
+      "file": "menu/miniatura_fase2.png",
+      "kind": "menu",
+      "width": 98,
+      "height": 56
+    },
+    {
+      "file": "menu/miniatura_fase3.png",
+      "kind": "menu",
+      "width": 98,
+      "height": 56
+    },
+    {
+      "file": "menu/icone_32.png",
+      "kind": "menu",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "menu/capa_itch_nativa_315x250.png",
+      "kind": "menu",
+      "width": 315,
+      "height": 250
+    }
+  ]
+}

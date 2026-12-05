@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9a7ef18e421211488611ba340205e29, type: 3}
+  m_Name: fase1
+  m_EditorClassIdentifier: Assembly-CSharp::RioTubarao.PhaseData
+  index: 1
+  title: MARGEM
+  banks: {fileID: 21300000, guid: 6fdc5ec7c733ca943bad86e72be4735a, type: 3}
+  urban: 0
+  rain: 0
+  duration: 480
+  sortGoal: 15
+  rescueGoal: 2
+  waveGoal: 0
+  minHealthAtEnd: 0
+  items:
+  - {fileID: 11400000, guid: bb3518dda90652e4e852b75315d69e7d, type: 2}
+  - {fileID: 11400000, guid: 4c88e4c431b878846b932121be768b0d, type: 2}
+  - {fileID: 11400000, guid: 3f67e5c2d33be844a866130276c883c8, type: 2}
+  spawnInterval: 6
+  maxFloating: 6
+  current: 6
+  bueiros: 0
+  bueiroInterval: 28
+  waveTimes: []
+  waveSize: 7
+  tire: {fileID: 0}
+  firstRescueAt: 30
+  rescueInterval: 45
+  maxTrapped: 1
+  lesson: 'CADA LIXO TEM SUA LIXEIRA: SEPARAR EM CASA AJUDA O RIO.'
