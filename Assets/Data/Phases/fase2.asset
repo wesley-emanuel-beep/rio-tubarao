@@ -40,4 +40,7 @@ MonoBehaviour:
   firstRescueAt: 25
   rescueInterval: 38
   maxTrapped: 2
+  rescueEveryCollected: 5
+  surgeEveryCollected: 7
+  surgeSize: 4
   lesson: "O LIXO JOGADO NA RUA DESCE PELOS BUEIROS AT\xC9 O RIO."

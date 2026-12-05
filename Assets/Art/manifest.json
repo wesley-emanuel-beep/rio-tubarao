@@ -1107,6 +1107,25 @@
       "kind": "menu",
       "width": 315,
       "height": 250
+    },
+    {
+      "file": "sprites/lixo/pera_teto.png",
+      "kind": "item",
+      "width": 16,
+      "height": 20
+    },
+    {
+      "file": "sprites/lixo/pera_teto_boiando.png",
+      "kind": "animation",
+      "frame_width": 26,
+      "frame_height": 25,
+      "frames": 2,
+      "fps": 2,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
     }
   ]
 }

@@ -32,6 +32,12 @@ namespace RioTubarao
         public float firstRescueAt = 25f;
         public float rescueInterval = 40f;
         public int maxTrapped = 1;
+        [Header("Gatilhos por lixo recolhido (0 = desligado)")]
+        [Tooltip("A cada N lixos recolhidos, um peixe fica preso na hora.")]
+        public int rescueEveryCollected = 6;
+        [Tooltip("A cada N lixos recolhidos, a proxima onda vem na hora; sem ondas na fase, desce uma rajada de lixo.")]
+        public int surgeEveryCollected = 8;
+        public int surgeSize = 4;
         [TextArea] public string lesson = "SEPARAR O LIXO EM CASA EVITA QUE ELE CHEGUE AO RIO.";
 
         public string Objective()

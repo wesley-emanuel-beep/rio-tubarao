@@ -27,13 +27,24 @@ namespace RioTubarao
         public float nameRange = 56;
         public float deliverRadius = 14;
         public float waveCurrentBoost = 1.25f;
+        [Tooltip("Intervalo minimo entre duas ondas, em segundos.")]
+        public float minWaveGap = 30f;
+
+        [Header("Item secreto")]
+        public ItemData secretItem;
+        [Tooltip("Chance de cada lixo novo ser o item secreto (1 em N).")]
+        public int secretOneIn = 400;
+        [Tooltip("Lixos que a fase precisa ter soltado antes do secreto poder aparecer.")]
+        public int secretAfterSpawns = 15;
+        int spawnedCount;
+        bool secretOut;
 
         PhaseData phase;
         GameFlow game;
         public readonly List<FloatingItem> active = new List<FloatingItem>();
         readonly Stack<FloatingItem> free = new Stack<FloatingItem>();
         readonly List<GameObject> gushes = new List<GameObject>();
-        float timer, bueiroTimer, elapsed;
+        float timer, bueiroTimer, elapsed, waveFloor;
         int waveIndex;
         public int WavesStarted => waveIndex;
         readonly int[] waveLeft = new int[8];
@@ -54,6 +65,9 @@ namespace RioTubarao
             System.Array.Clear(waveSpawned, 0, waveSpawned.Length);
             waveIndex = 0;
             elapsed = 0;
+            waveFloor = 0;
+            spawnedCount = 0;
+            secretOut = false;
             tireOut = false;
             timer = 2.5f;
             bueiroTimer = p.bueiroInterval * 0.6f;
@@ -86,11 +100,8 @@ namespace RioTubarao
                 }
             }
 
-            if (phase.waveTimes != null && waveIndex < phase.waveTimes.Length && elapsed >= phase.waveTimes[waveIndex])
-            {
-                StartCoroutine(Wave(waveIndex));
-                waveIndex++;
-            }
+            if (phase.waveTimes != null && waveIndex < phase.waveTimes.Length && elapsed >= Mathf.Max(phase.waveTimes[waveIndex], waveFloor))
+                StartNextWave();
 
             float cur = Current;
             var drop = DropZonePx;
@@ -150,8 +161,46 @@ namespace RioTubarao
             Px.Place(nameLabel.transform, near.pos.x, near.pos.y - near.halfSize.y - 12);
         }
 
+        void StartNextWave()
+        {
+            StartCoroutine(Wave(waveIndex));
+            waveIndex++;
+            waveFloor = elapsed + minWaveGap;
+        }
+
+        bool WaveRunning => waveIndex > 0 && !waveSpawned[waveIndex - 1];
+
+        /// <summary>Gatilho por lixo recolhido: adianta a proxima onda ou solta uma rajada rio acima.</summary>
+        public void Surge()
+        {
+            if (phase.waveTimes != null && phase.waveTimes.Length > 0)
+            {
+                if (waveIndex < phase.waveTimes.Length && !WaveRunning && !game.InWave) StartNextWave();
+                return;
+            }
+            if (phase.bueiros && Random.value < 0.5f) StartCoroutine(BueiroBurst(bueiros[Random.Range(0, bueiros.Length)]));
+            else StartCoroutine(Rush());
+        }
+
+        System.Collections.IEnumerator Rush()
+        {
+            float y = Random.Range(60f, 136f);
+            for (int k = 0; k < phase.surgeSize; k++)
+            {
+                if (active.Count < phase.maxFloating + 4)
+                    Spawn(Pick(), new Vector2(334 + Random.Range(0f, 8f), Mathf.Clamp(y + Random.Range(-14f, 14f), 50, 146)));
+                yield return new WaitForSeconds(0.45f);
+            }
+        }
+
         ItemData Pick()
         {
+            spawnedCount++;
+            if (secretItem != null && !secretOut && spawnedCount > secretAfterSpawns && Random.Range(0, secretOneIn) == 0)
+            {
+                secretOut = true;
+                return secretItem;
+            }
             // os itens novos da fase aparecem mais vezes
             var fresh = phase.items.Where(d => d.firstPhase == phase.index).ToList();
             if (fresh.Count > 0 && Random.value < 0.45f) return fresh[Random.Range(0, fresh.Count)];
@@ -174,6 +223,7 @@ namespace RioTubarao
             active.Remove(it);
             if (it.wave >= 0) waveLeft[it.wave]--;
             if (it.IsTire) tireOut = false;
+            if (it.data == secretItem) secretOut = false;
             if (canoe.towed == it) canoe.towed = null;
             it.gameObject.SetActive(false);
             free.Push(it);

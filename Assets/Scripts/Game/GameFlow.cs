@@ -388,6 +388,7 @@ namespace RioTubarao
         {
             Sorting.Take(it.data);
             collected++;
+            CollectTriggers();
             health.Add(2);
             AddScore(10, it.pos);
             Fx(fxCollect, it.pos);
@@ -403,6 +404,24 @@ namespace RioTubarao
                 hud.Toast(Touch ? "TOQUE NA LIXEIRA CERTA" : "APERTE 1, 2 OU 3 PARA SEPARAR",
                           "O PRIMEIRO DA FILA VAI PARA A LIXEIRA", Pal.Gold, it.data.icon, true);
             }
+            if (!string.IsNullOrEmpty(it.data.secretTitle))
+            {
+                AddScore(it.data.secretBonus, it.pos + new Vector2(0, -10));
+                hud.Toast(it.data.secretTitle, it.data.secretLine, Pal.Gold, it.data.icon, true);
+                Sfx.Play("combo");
+                ScreenFade.FlashWhite(0.3f, 0.12f);
+                HitStop(0.12f);
+            }
+        }
+
+        void CollectTriggers()
+        {
+            if (phase.rescueEveryCollected > 0 && collected % phase.rescueEveryCollected == 0 && rescues.Count < phase.maxTrapped)
+            {
+                SpawnRescue();
+                rescueTimer = phase.rescueInterval * Random.Range(0.8f, 1.2f);
+            }
+            if (phase.surgeEveryCollected > 0 && collected % phase.surgeEveryCollected == 0) spawner.Surge();
         }
 
         public void OnQueueFull()

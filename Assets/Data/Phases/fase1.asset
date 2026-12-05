@@ -37,4 +37,7 @@ MonoBehaviour:
   firstRescueAt: 30
   rescueInterval: 45
   maxTrapped: 1
+  rescueEveryCollected: 6
+  surgeEveryCollected: 8
+  surgeSize: 4
   lesson: 'CADA LIXO TEM SUA LIXEIRA: SEPARAR EM CASA AJUDA O RIO.'

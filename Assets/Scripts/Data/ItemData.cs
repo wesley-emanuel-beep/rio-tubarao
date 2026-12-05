@@ -17,6 +17,11 @@ namespace RioTubarao
         [Header("Sprites")]
         public Sprite icon;
         public Sprite[] floating;
+        [Header("Item secreto")]
+        [Tooltip("Aviso ao recolher; preenchido so no item secreto.")]
+        public string secretTitle;
+        public string secretLine;
+        public int secretBonus;
 
         public static string BinName(Bin b) =>
             b == Bin.Reciclavel ? "RECICLÁVEL" : b == Bin.Organico ? "ORGÂNICO" : b == Bin.Rejeito ? "REJEITO" : "PÍER";
